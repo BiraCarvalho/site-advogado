@@ -1,0 +1,393 @@
+{
+  "header": {
+    "logo": {
+      "text": "Rodis Consultoria",
+      "subtext": "Advocacia & Consultoria"
+    },
+    "nav": [
+      { "label": "Início", "href": "#inicio" },
+      { "label": "Sobre", "href": "#sobre" },
+      { "label": "Serviços", "href": "#servicos" },
+      { "label": "Atendimento", "href": "#atendimento" },
+      { "label": "Contato", "href": "#contato" }
+    ],
+    "contact": {
+      "phone": "(19) 99876-5432",
+      "whatsapp": "5519998765432",
+      "email": "contato@rodiconsultoria.com.br"
+    },
+    "cta": "Agende sua Consulta"
+  },
+  "hero": {
+    "tagline": "Advocacia especializada em suas necessidades",
+    "title": "Soluções jurídicas com transparência e dedicação",
+    "subtitle": "Atuamos em Benefícios INSS, Direito Trabalhista e Restituição de Impostos. Cuide da sua vida com o suporte de quem entende do assunto.",
+    "cta": {
+      "primary": "Fale Conosco pelo WhatsApp",
+      "secondary": "Conheça Nossos Serviços"
+    },
+    "oabNote": "OAB/SP nº 285.179 — Dr. Rodrigo Israel da Silva",
+    "stats": [
+      { "number": "+500", "label": "Clientes Atendidos" },
+      { "number": "98%", "label": "Taxa de Sucesso" },
+      { "number": "+10", "label": "Anos de Experiência" }
+    ]
+  },
+  "about": {
+    "sectionTitle": "Quem Somos",
+    "title": "Dr. Rodrigo Israel da Silva",
+    "subtitle": "Advogado e Consultor Jurídico — OAB/SP nº 285.179",
+    "description": "Com mais de 10 anos de experiência em direito previdenciário, trabalhista e tributário, o Dr. Rodrigo Israel da Silva fundou a Rodis Consultoria com o objetivo de oferecer soluções jurídicas acessíveis e eficazes para pessoas que enfrentam burocracias e injustiças no sistema brasileiro.",
+    "mission": "Nossa missão é democratizar o acesso à justiça, oferecendo orientação clara e transparente para cada cliente, em todas as etapas do processo.",
+    "values": [
+      {
+        "icon": "scale",
+        "title": "Ética e Transparência",
+        "description": "Seguimos rigorosamente o Código de Ética da OAB. Cada orientação é pautada na legalidade e na honestidade."
+      },
+      {
+        "icon": "users",
+        "title": "Atendimento Humanizado",
+        "description": "Cada caso é único. Escutamos, entendemos e personalizamos nossa atuação para atender às necessidades de cada cliente."
+      },
+      {
+        "icon": "award",
+        "title": "Excelência Técnica",
+        "description": "Atualização constante sobre legislação e jurisprudência para garantir a melhor estratégia em cada caso."
+      }
+    ],
+    "oabCompliance": "Este escritório opera em estrita conformidade com o Provimento nº 205/2021 da OAB, que regulamenta a comunicação e publicidade dos serviços advocatícios."
+  },
+  "services": {
+    "sectionTitle": "Áreas de Atuação",
+    "title": "Especializados no que mais importa",
+    "subtitle": "Três pilares de atuação para resolver os problemas jurídicos que mais afetam sua vida e seu patrimônio.",
+    "items": [
+      {
+        "id": "inss",
+        "icon": "shield",
+        "title": "Benefícios INSS",
+        "tagline": "Garanta seus direitos previdenciários",
+        "description": "Auxílio-doença, aposentadoria por invalidez, aposentadoria por idade, pensão por morte, auxílio-acidente e BPC/LOAS.",
+        "clientProfile": "Pessoas que necessitam de benefícios previdenciários, seja por motivo de doença, acidente, idade avançada ou condição de vulnerabilidade social.",
+        "painPoints": [
+          "Benefício indeferido injustamente",
+          "Atraso prolongado na análise do INSS",
+          "Dúvidas sobre elegibilidade e documentação",
+          "Necessidade de perícia médica",
+          "Burocracia excessiva e falta de orientação"
+        ],
+        "solutions": [
+          "Análise completa da documentação",
+          "Elaboração de requerimento administrativo",
+          "Acompanhamento de perícia médica",
+          "Recurso em caso de indeferimento",
+          "Ação judicial contra o INSS"
+        ],
+        "triageQuestions": [
+          {
+            "id": "inss_q1",
+            "question": "Qual o tipo de benefício que você precisa?",
+            "options": [
+              "Aposentadoria por idade",
+              "Aposentadoria por invalidez",
+              "Auxílio-doença (B31)",
+              "Auxílio-acidente",
+              "Pensão por morte",
+              "BPC/LOAS",
+              "Não sei / Preciso de orientação"
+            ]
+          },
+          {
+            "id": "inss_q2",
+            "question": "Seu benefício já foi indeferido ou está em análise?",
+            "options": [
+              "Foi indeferido",
+              "Está em análise",
+              "Ainda não foi solicitado",
+              "Não sei o status"
+            ]
+          },
+          {
+            "id": "inss_q3",
+            "question": "Você possui documentação médica que comprove sua condição?",
+            "options": [
+              "Sim, tenho laudos e exames",
+              "Tenho parcialmente",
+              "Não possuo documentação médica",
+              "Preciso ajuda para conseguir"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "trabalhista",
+        "icon": "briefcase",
+        "title": "Direito Trabalhista / Cobrança",
+        "tagline": "Defenda seus direitos como trabalhador",
+        "description": "Horas extras, adicional noturno, insalubridade, periculosidade, demissão sem justa causa, FGTS, vale-transporte e verbas rescisórias.",
+        "clientProfile": "Trabalhadores que tiveram seus direitos violados, foram demitidos indevidamente ou possuem créditos trabalhistas não quitados.",
+        "painPoints": [
+          "Demissão sem justa causa e verbas não pagas",
+          "Horas extras não compensadas",
+          "Trabalho em condições insalubres sem adicional",
+          "FGTS não depositado",
+          "Cobranças abusivas de empregadores"
+        ],
+        "solutions": [
+          "Cálculo de verbas rescisórias",
+          "Ação trabalhista para horas extras",
+          "Reclamação por insalubridade/periculosidade",
+          "Cobrança de FGTS e multas",
+          "Defesa em cobranças trabalhistas"
+        ],
+        "triageQuestions": [
+          {
+            "id": "trab_q1",
+            "question": "Qual a situação trabalhista que você enfrenta?",
+            "options": [
+              "Demissão sem justa causa",
+              "Horas extras não pagas",
+              "Condições insalubres/perigosas",
+              "FGTS não depositado",
+              "Cobrança trabalhista",
+              "Outro motivo"
+            ]
+          },
+          {
+            "id": "trab_q2",
+            "question": "Você ainda está empregado ou já foi demitido?",
+            "options": [
+              "Ainda estou empregado",
+              "Fui demitido recentemente",
+              "Fui demitido há mais de 2 anos",
+              "Estou em período de experiência"
+            ]
+          },
+          {
+            "id": "trab_q3",
+            "question": "Você possui comprovantes de pagamento (holerites) ou outros documentos?",
+            "options": [
+              "Sim, tenho todos os documentos",
+              "Tenho parcialmente",
+              "Não possuo documentos",
+              "Preciso ajuda para obter"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "restituicao",
+        "icon": "calculator",
+        "title": "Restituição (IR e INSS)",
+        "tagline": "Recupere o que é seu por direito",
+        "description": "Restituição de imposto de renda, recolhimento indevido de INSS como contribuinte individual ou facultativo, e compensação de tributos.",
+        "clientProfile": "Contribuintes que pagaram impostos ou contribuições indevidamente, descontos indevidos em folha de pagamento ou erros no recolhimento previdenciário.",
+        "painPoints": [
+          "Imposto de renda retido em demasia",
+          "INSS descontado sem vínculo empregatício",
+          "Dobro de pagamento de contribuições",
+          "Erros em guias de recolhimento",
+          "Dificuldade para obter restituição"
+        ],
+        "solutions": [
+          "Análise de retrocessos e descontos",
+          "Ação de restituição de IR",
+          "Ação de repetição de indébito previdenciário",
+          "Compensação tributária",
+          "Planejamento fiscal preventivo"
+        ],
+        "triageQuestions": [
+          {
+            "id": "rest_q1",
+            "question": "Qual tipo de restituição você procura?",
+            "options": [
+              "Imposto de renda (IRPF/IRPJ)",
+              "INSS como contribuinte individual",
+              "INSS como facultativo",
+              "Desconto indevido em folha",
+              "Não sei / Preciso de análise"
+            ]
+          },
+          {
+            "id": "rest_q2",
+            "question": "Há quanto tempo ocorrem os recolhimentos indevidos?",
+            "options": [
+              "Menos de 1 ano",
+              "1 a 3 anos",
+              "Mais de 3 anos",
+              "Não sei precisar"
+            ]
+          },
+          {
+            "id": "rest_q3",
+            "question": "Você possui comprovantes de recolhimento (DARFs, guias)?",
+            "options": [
+              "Sim, tenho todos",
+              "Tenho parcialmente",
+              "Não possuo",
+              "Preciso ajuda para obter"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "attendance": {
+    "sectionTitle": "Como Atendemos",
+    "title": "Atendimento presencial e virtual",
+    "subtitle": "Escolha a modalidade que melhor atende suas necessidades. Todos os atendimentos seguem rigoroso protocolo de sigilo profissional.",
+    "modes": [
+      {
+        "id": "presencial",
+        "icon": "building",
+        "title": "Atendimento Presencial",
+        "location": "Campinas/SP",
+        "address": "Av. Anchieta, 200 — Sala 1501, Centro, Campinas/SP",
+        "features": [
+          "Sala privativa com total sigilo",
+          "Análise presencial de documentos",
+          "Assinatura de procuração e documentos",
+          "Atendimento personalizado"
+        ],
+        "note": "Atendimento exclusivamente com agendamento prévio."
+      },
+      {
+        "id": "virtual",
+        "icon": "video",
+        "title": "Atendimento Virtual",
+        "location": "Todo o Brasil",
+        "features": [
+          "Videochamada por Google Meet ou Zoom",
+          "Análise digital de documentos",
+          "Assinatura eletrônica de documentos",
+          "Mesma qualidade e sigilo do presencial",
+          "Acessibilidade total para clientes de outros estados"
+        ],
+        "note": "Ideal para clientes de outras localidades ou com mobilidade reduzida."
+      }
+    ],
+    "protocol": {
+      "title": "Protocolo de Entrevista",
+      "subtitle": "Nosso processo em 4 passos para garantir transparência e eficiência:",
+      "steps": [
+        {
+          "number": 1,
+          "title": "Primeiro Contato",
+          "description": "Preencha o formulário ou entre em contato pelo WhatsApp. Iremos agendar sua primeira entrevista."
+        },
+        {
+          "number": 2,
+          "title": "Análise Preliminar",
+          "description": "Apresente sua documentação e descreva sua situação. Faremos uma avaliação inicial do seu caso."
+        },
+        {
+          "number": 3,
+          "title": "Parecer Jurídico",
+          "description": "Após análise completa, apresentaremos um parecer com as opções jurídicas disponíveis e a melhor estratégia."
+        },
+        {
+          "number": 4,
+          "title": "Formalização",
+          "description": "Com aprovação do cliente, formalizamos a contratação com contrato claro e transparente."
+        }
+      ]
+    }
+  },
+  "booking": {
+    "sectionTitle": "Agende sua Consulta",
+    "title": "Vamos conversar sobre seu caso",
+    "subtitle": "Preencha o formulário abaixo para agendar sua primeira entrevista. É gratuita e sem compromisso.",
+    "form": {
+      "fields": [
+        {
+          "id": "name",
+          "label": "Nome Completo",
+          "type": "text",
+          "required": true,
+          "placeholder": "Seu nome completo"
+        },
+        {
+          "id": "email",
+          "label": "E-mail",
+          "type": "email",
+          "required": true,
+          "placeholder": "seu@email.com.br"
+        },
+        {
+          "id": "phone",
+          "label": "Telefone / WhatsApp",
+          "type": "tel",
+          "required": true,
+          "placeholder": "(00) 00000-0000"
+        },
+        {
+          "id": "service",
+          "label": "Área de Interesse",
+          "type": "select",
+          "required": true,
+          "options": [
+            { "value": "", "label": "Selecione uma área" },
+            { "value": "inss", "label": "Benefícios INSS" },
+            { "value": "trabalhista", "label": "Direito Trabalhista" },
+            { "value": "restituicao", "label": "Restituição (IR/INSS)" },
+            { "value": "outro", "label": "Outra área" }
+          ]
+        },
+        {
+          "id": "modality",
+          "label": "Modalidade de Atendimento",
+          "type": "select",
+          "required": true,
+          "options": [
+            { "value": "", "label": "Selecione a modalidade" },
+            { "value": "presencial", "label": "Presencial (Campinas/SP)" },
+            { "value": "virtual", "label": "Virtual (Google Meet / Zoom)" }
+          ]
+        },
+        {
+          "id": "message",
+          "label": "Descreva brevemente sua situação",
+          "type": "textarea",
+          "required": false,
+          "placeholder": "Conte-nos um pouco sobre seu caso para melhor direcionarmos o atendimento..."
+        }
+      ],
+      "submitText": "Agendar Primeira Entrevista",
+      "successMessage": "Mensagem enviada com sucesso! Entraremos em contato em até 24 horas úteis."
+    },
+    "calendar": {
+      "title": "Horários Disponíveis",
+      "description": "Segunda a Sexta-feira, das 9h às 18h. Horários especiais sob consulta.",
+      "availableSlots": [
+        "Segunda-feira: 09:00 - 18:00",
+        "Terça-feira: 09:00 - 18:00",
+        "Quarta-feira: 09:00 - 18:00",
+        "Quinta-feira: 09:00 - 18:00",
+        "Sexta-feira: 09:00 - 18:00"
+      ]
+    }
+  },
+  "footer": {
+    "firm": {
+      "name": "Rodis Consultoria",
+      "cnpj": "XX.XXX.XXX/0001-XX",
+      "address": "Av. Anchieta, 200 — Sala 1501, Centro, Campinas/SP",
+      "phone": "(19) 99876-5432",
+      "email": "contato@rodiconsultoria.com.br",
+      "oab": "OAB/SP nº 285.179"
+    },
+    "social": [
+      { "platform": "linkedin", "url": "#" },
+      { "platform": "instagram", "url": "#" },
+      { "platform": "facebook", "url": "#" }
+    ],
+    "links": [
+      { "label": "Política de Privacidade", "href": "#" },
+      { "label": "Termos de Uso", "href": "#" },
+      { "label": "OAB/SP", "href": "https://www.oabsp.org.br/" }
+    ],
+    "disclaimer": "AVISO LEGAL: Este site tem caráter meramente informativo e educacional. As informações aqui disponibilizadas não substituem a consulta jurídica formal, nem constituem assessoria jurídica. Cada caso é único e deve ser analisado individualmente por um advogado. O resultado de processos judiciais depende de diversos fatores e não pode ser garantido previamente. Este escritório segue rigorosamente o Código de Ética e Disciplina da OAB e o Provimento nº 205/2021, que regulamenta a comunicação e publicidade dos serviços advocatícios.",
+    "copyright": "© 2024 Rodis Consultoria — Dr. Rodrigo Israel da Silva (OAB/SP nº 285.179). Todos os direitos reservados."
+  }
+}
